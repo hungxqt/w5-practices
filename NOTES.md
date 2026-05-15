@@ -91,3 +91,7 @@ We can see that, the cold start time is 85.69ms
 ## Step 6 - Teardown
 
 ![alt text](images/image_6.png)
+
+## Evidence pack
+
+![alt text](images/image_7.png)
